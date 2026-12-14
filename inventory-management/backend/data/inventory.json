@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "id": "aa8397400bb7",
+      "name": "watch",
+      "category": "electronics",
+      "price": 5678,
+      "stock": 0,
+      "threshold": 5
+    },
+    {
+      "id": "5a526b36060c",
+      "name": "fridge",
+      "category": "electronics",
+      "price": 60000,
+      "stock": 9,
+      "threshold": 5
+    },
+    {
+      "id": "ea25dd383416",
+      "name": "mobile",
+      "category": "electronics",
+      "price": 70000,
+      "stock": 0,
+      "threshold": 5
+    }
+  ],
+  "sales": [
+    {
+      "id": "f6786bffed9c",
+      "product_id": "5a526b36060c",
+      "name": "fridge",
+      "quantity": 1,
+      "unit_price": 60000,
+      "total": 60000,
+      "date": "2026-12-14T18:59:46.893380+00:00"
+    },
+    {
+      "id": "a045d2f38f86",
+      "product_id": "ea25dd383416",
+      "name": "mobile",
+      "quantity": 4,
+      "unit_price": 70000,
+      "total": 280000,
+      "date": "2026-12-14T19:00:01.327344+00:00"
+    }
+  ]
+}
